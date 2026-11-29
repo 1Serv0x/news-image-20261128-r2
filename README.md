@@ -1,4 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/news-image-20261128) [![competition](https://make.fun/c/news-image-20261128/badge.svg)](https://make.fun/c/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/1Serv0x/news-image-20261128-r2/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/1Serv0x/news-image-20261128-r2/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 # Sum up 28 November's world news in one image
 
