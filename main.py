@@ -12,7 +12,7 @@ import shutil
 import sys
 
 ENTRY = "entry.png"
-OUTPUT = "front-page.png"
+OUTPUT = "entry.png"
 
 
 def main():
